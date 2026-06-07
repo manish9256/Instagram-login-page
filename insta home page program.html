@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram - Home Page Mockup</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #fafafa;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        .header {
+            background: white;
+            border-bottom: 1px solid #dbdbdb;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 10;
+        }
+        .header .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .header input {
+            width: 200px;
+            padding: 5px;
+            border: 1px solid #dbdbdb;
+            border-radius: 5px;
+        }
+        .header .icons {
+            display: flex;
+            gap: 15px;
+        }
+        .header .icons i {
+            font-size: 24px;
+            cursor: pointer;
+        }
+        .stories {
+            margin-top: 70px;
+            background: white;
+            border: 1px solid #dbdbdb;
+            padding: 10px;
+            display: flex;
+            gap: 10px;
+            overflow-x: auto;
+        }
+        .story {
+            text-align: center;
+            min-width: 60px;
+        }
+        .story img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: 2px solid #e1306c;
+        }
+        .feed {
+            max-width: 600px;
+            margin: 20px auto;
+        }
+        .post {
+            background: white;
+            border: 1px solid #dbdbdb;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+        .post-header {
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .post-header img {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+        }
+        .post-image {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+        }
+        .post-actions {
+            padding: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .post-actions .left {
+            display: flex;
+            gap: 10px;
+        }
+        .post-actions i {
+            cursor: pointer;
+        }
+        .post-likes, .post-caption {
+            padding: 0 10px 10px;
+        }
+        .sidebar {
+            position: fixed;
+            right: 20px;
+            top: 100px;
+            width: 300px;
+            background: white;
+            border: 1px solid #dbdbdb;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        .sidebar .profile {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .sidebar .profile img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+        }
+        .sidebar .suggestions {
+            margin-top: 20px;
+        }
+        .sidebar .suggestion {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        .sidebar .suggestion img {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+        }
+        .sidebar .suggestion button {
+            background: #0095f6;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="header">
+        <div class="logo">Instagram</div>
+        <input type="text" placeholder="Search">
+        <div class="icons">
+            <i class="fas fa-home"></i>
+            <i class="fas fa-paper-plane"></i>
+            <i class="fas fa-compass"></i>
+            <i class="fas fa-heart"></i>
+            <i class="fas fa-user"></i>
+        </div>
+    </div>
+
+    <div class="stories">
+        <div class="story">
+            <img src="https://via.placeholder.com/50" alt="Story">
+            <p>Your Story</p>
+        </div>
+        <div class="story">
+            <img src="https://via.placeholder.com/50" alt="Story">
+            <p>User1</p>
+        </div>
+        <div class="story">
+            <img src="https://via.placeholder.com/50" alt="Story">
+            <p>User2</p>
+        </div>
+        <!-- Add more stories as needed -->
+    </div>
+
+    <div class="feed">
+        <div class="post">
+            <div class="post-header">
+                <img src="https://via.placeholder.com/30" alt="Profile">
+                <span>user_example</span>
+                <i class="fas fa-ellipsis-h" style="margin-left: auto;"></i>
+            </div>
+            <img class="post-image" src="https://via.placeholder.com/600x400" alt="Post">
+            <div class="post-actions">
+                <div class="left">
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-comment"></i>
+                    <i class="fas fa-paper-plane"></i>
+                </div>
+                <i class="fas fa-bookmark"></i>
+            </div>
+            <div class="post-likes">
+                <strong>1,234 likes</strong>
+            </div>
+            <div class="post-caption">
+                <strong>user_example</strong> This is a sample post caption. #instagram #mockup
+            </div>
+        </div>
+        <!-- Repeat .post for more posts -->
+        <div class="post">
+            <div class="post-header">
+                <img src="https://via.placeholder.com/30" alt="Profile">
+                <span>another_user</span>
+                <i class="fas fa-ellipsis-h" style="margin-left: auto;"></i>
+            </div>
+            <img class="post-image" src="https://via.placeholder.com/600x400" alt="Post">
+            <div class="post-actions">
+                <div class="left">
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-comment"></i>
+                    <i class="fas fa-paper-plane"></i>
+                </div>
+                <i class="fas fa-bookmark"></i>
+            </div>
+            <div class="post-likes">
+                <strong>567 likes</strong>
+            </div>
+            <div class="post-caption">
+                <strong>another_user</strong> Another sample post. Enjoying the mockup!
+            </div>
+        </div>
+    </div>
+
+    <div class="sidebar">
+        <div class="profile">
+            <img src="https://via.placeholder.com/50" alt="Your Profile">
+            <div>
+                <strong>your_username</strong>
+                <p>Your Name</p>
+            </div>
+            <a href="#" style="margin-left: auto; color: #0095f6;">Switch</a>
+        </div>
+        <div class="suggestions">
+            <p><strong>Suggestions for you</strong> <a href="#" style="float: right;">See All</a></p>
+            <div class="suggestion">
+                <img src="https://via.placeholder.com/30" alt="Suggestion">
+                <div>
+                    <strong>suggested_user1</strong>
+                    <p>Followed by user2</p>
+                </div>
+                <button>Follow</button>
+            </div>
+            <div class="suggestion">
+                <img src="https://via.placeholder.com/30" alt="Suggestion">
+                <div>
+                    <strong>suggested_user2</strong>
+                    <p>Followed by user3</p>
+                </div>
+                <button>Follow</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Simple JS for interactivity (e.g., like button toggle)
+        document.querySelectorAll('.fa-heart').forEach(heart => {
+            heart.addEventListener('click', function() {
+                this.classList.toggle('fas');
+                this.classList.toggle('far');
+                this.style.color = this.classList.contains('fas') ? 'red' : 'black';
+            });
+        });
+    </script>
+</body>
+</html>
